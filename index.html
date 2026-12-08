@@ -2,414 +2,680 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jam Serut Mewah – Elegan Rantai Bunga</title>
-<meta name="description" content="Jam tangan serut wanita model rantai bunga kristal. Diskon 50%, cuma Rp149.000, gratis ongkir seluruh Indonesia.">
+<meta name="description" content="Jam tangan serut wanita rantai bunga kristal. Cuma Rp149.000, gratis ongkir, bisa COD.">
+<meta name="theme-color" content="#1f1719">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="noarchive">
+<link rel="preload" as="image" href="img/1-720.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{
-  --rose:#b76e79; --rose-dark:#8f4f5a; --rose-soft:#f8ece9; --gold:#c9a45c;
-  --ink:#2b2224; --muted:#7a6a6d; --line:#ecdfdc; --bg:#fffaf8; --card:#fff;
-  --green:#1faa59; --red:#e0384a;
+  --rose:#b76e79;--rose-d:#8a4652;--rose-s:#fbefec;--blush:#f6dfda;
+  --gold:#d4ad62;--gold-s:#f8f0e0;--ink:#1f1719;--ink2:#2b2224;--muted:#776669;
+  --line:#eee1de;--bg:#f3e8e5;--green:#169c4f;--red:#e0263f;
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --safe:env(safe-area-inset-bottom,0px);
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Poppins,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;padding-bottom:84px}
-img{max-width:100%;display:block}
-.wrap{max-width:560px;margin:0 auto;background:var(--card);min-height:100vh;box-shadow:0 0 40px rgba(0,0,0,.06)}
-section{padding:28px 18px}
-h1,h2{font-family:"Playfair Display",serif;line-height:1.25}
-h2{font-size:1.55rem;text-align:center;margin-bottom:16px}
-h2 span{color:var(--rose)}
-.topbar{background:var(--ink);color:#fff;text-align:center;font-size:.8rem;padding:8px 12px;letter-spacing:.3px}
-.topbar b{color:var(--gold)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.55;padding-bottom:calc(78px + var(--safe));-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  -webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input,textarea{-webkit-user-select:text;user-select:text}
+img{max-width:100%;height:auto;display:block;-webkit-user-drag:none;pointer-events:none}
+.thumbs img{pointer-events:auto}
+.wrap{width:100%;max-width:520px;margin:0 auto;background:#fff;overflow:hidden}
+@media(min-width:521px){.wrap{box-shadow:0 0 50px rgba(0,0,0,.08)}}
+section{padding:36px 16px}
+h1,h2{font-family:var(--serif);line-height:1.2;letter-spacing:-.3px;font-weight:700}
+h2{font-size:clamp(1.45rem,6.6vw,1.75rem);text-align:center;margin-bottom:8px}
+h2 em{color:var(--rose);font-style:italic}
+.kick{display:block;text-align:center;font-size:.68rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:var(--rose);margin-bottom:6px}
+.lead{text-align:center;color:var(--muted);font-size:.92rem;margin:0 auto 20px;max-width:440px}
+.dark{background:var(--ink);color:#fff}.dark h2{color:#fff}.dark h2 em{color:var(--gold)}.dark .lead{color:#c8bcbe}.dark .kick{color:var(--gold)}
+.hl{background:linear-gradient(transparent 58%,#ffd9de 58%);font-weight:700}
+.dark .hl{background:linear-gradient(transparent 58%,rgba(212,173,98,.45) 58%)}
+
+/* topbar */
+.top{background:var(--red);color:#fff;font-size:.76rem;font-weight:700;padding:7px 0;overflow:hidden;white-space:nowrap}
+.mq{display:inline-block;padding-left:100%;animation:mq 20s linear infinite}
+@keyframes mq{to{transform:translateX(-100%)}}
 
 /* hero */
 .hero{padding:0}
-.hero-img{position:relative}
-.badge-off{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font-weight:700;border-radius:50%;width:74px;height:74px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:1.3rem;line-height:1;box-shadow:0 6px 16px rgba(224,56,74,.35);transform:rotate(-10deg)}
-.badge-off small{font-size:.65rem;font-weight:600}
-.hero-text{padding:22px 18px 6px;text-align:center}
-.eyebrow{display:inline-block;background:var(--rose-soft);color:var(--rose-dark);font-size:.75rem;font-weight:600;padding:5px 12px;border-radius:30px;margin-bottom:10px}
-.hero h1{font-size:1.75rem}
-.hero p.sub{color:var(--muted);margin-top:8px;font-size:.95rem}
+.himg{position:relative;aspect-ratio:1080/1067;background:var(--rose-s)}
+.himg img{width:100%;height:100%;object-fit:cover}
+.badge{position:absolute;top:12px;left:12px;width:76px;height:76px;border-radius:50%;background:var(--red);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;font-size:1.35rem;line-height:1;transform:rotate(-12deg);box-shadow:0 8px 18px rgba(224,38,63,.4)}
+.badge small{font-size:.58rem;letter-spacing:.5px}
+.hpill{position:absolute;bottom:12px;left:12px;right:12px;display:flex;justify-content:center}
+.hpill span{background:rgba(31,23,25,.82);color:#fff;font-size:.74rem;font-weight:600;padding:7px 14px;border-radius:30px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.htxt{padding:22px 16px 0;text-align:center}
+.warn{display:inline-block;background:#fff1f3;color:var(--red);border:1px solid #ffd0d7;font-size:.72rem;font-weight:800;padding:5px 12px;border-radius:30px;margin-bottom:12px;letter-spacing:.3px}
+.hero h1{font-size:clamp(1.65rem,7.6vw,2.1rem)}
+.hero h1 em{color:var(--rose)}
+.sub{color:var(--muted);font-size:.94rem;margin-top:10px}
+.sub b{color:var(--ink)}
 
-.price-box{margin:18px 18px 0;border:2px dashed var(--rose);border-radius:16px;padding:16px;text-align:center;background:linear-gradient(180deg,#fff,var(--rose-soft))}
-.price-old{color:var(--muted);text-decoration:line-through;font-size:1rem}
-.price-new{font-size:2.3rem;font-weight:700;color:var(--red);line-height:1.1}
-.price-tags{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:10px}
-.tag{font-size:.75rem;font-weight:600;padding:5px 10px;border-radius:8px}
-.tag.g{background:#e6f7ee;color:#127a3e}
-.tag.r{background:#fde8ea;color:#b4232f}
-.tag.b{background:#efeafd;color:#5a3fb0}
+.price{margin:18px 16px 0;border-radius:20px;padding:18px 16px;text-align:center;background:linear-gradient(160deg,#fff,var(--rose-s));border:2px solid var(--blush)}
+.price .o{font-size:.82rem;color:var(--muted)}
+.price .o s{font-size:1rem}
+.price .n{font-size:clamp(2.4rem,12vw,2.9rem);font-weight:900;color:var(--red);line-height:1.05;letter-spacing:-1.5px}
+.price .d{display:inline-block;margin-top:8px;background:var(--ink);color:#fff;font-size:.78rem;padding:6px 14px;border-radius:30px}
+.price .d b{color:var(--gold)}
 
-.countdown{margin:16px 18px 0;background:var(--ink);color:#fff;border-radius:14px;padding:14px;text-align:center}
-.countdown p{font-size:.82rem;opacity:.85}
-.cd{display:flex;justify-content:center;gap:10px;margin-top:8px}
-.cd div{background:#fff;color:var(--ink);border-radius:10px;min-width:60px;padding:6px 4px}
-.cd b{display:block;font-size:1.4rem;line-height:1.1}
-.cd span{font-size:.65rem;color:var(--muted);text-transform:uppercase}
+.stock{margin:14px 16px 0}
+.stock .t{display:flex;justify-content:space-between;font-size:.78rem;font-weight:700;margin-bottom:6px}
+.stock .t span:last-child{color:var(--red)}
+.bar{height:10px;background:#f1e4e1;border-radius:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#ff7a59,var(--red));border-radius:10px;width:0;transition:width 1.2s ease}
 
-.btn{display:block;width:100%;border:0;cursor:pointer;text-align:center;text-decoration:none;font-family:inherit;font-weight:700;font-size:1.05rem;padding:15px;border-radius:14px;color:#fff;background:linear-gradient(135deg,var(--rose),var(--rose-dark));box-shadow:0 8px 20px rgba(143,79,90,.35);transition:transform .15s}
-.btn:active{transform:scale(.98)}
-.btn.wa{background:linear-gradient(135deg,#25d366,#128c4a);box-shadow:0 8px 20px rgba(18,140,74,.3)}
-.pulse{animation:pulse 1.8s infinite}
-@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
-.cta-area{padding:18px}
+.cdw{margin:14px 16px 0;background:var(--ink);color:#fff;border-radius:16px;padding:12px;text-align:center}
+.cdw p{font-size:.78rem;opacity:.85}
+.cd{display:flex;justify-content:center;gap:8px;margin-top:6px}
+.cd div{background:#fff;color:var(--ink);border-radius:10px;min-width:58px;padding:5px 4px}
+.cd b{display:block;font-size:1.4rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.cd span{font-size:.6rem;color:var(--muted);text-transform:uppercase}
 
-/* trust strip */
-.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.trust div{text-align:center;font-size:.7rem;font-weight:600;color:var(--muted)}
-.trust i{display:block;font-style:normal;font-size:1.5rem;margin-bottom:2px}
+.btn{display:block;width:100%;border:0;cursor:pointer;text-align:center;text-decoration:none;font-family:inherit;font-weight:800;font-size:1.05rem;padding:16px 12px;border-radius:16px;color:#fff;background:linear-gradient(135deg,var(--red),#b5132b);box-shadow:0 10px 22px rgba(224,38,63,.35);transition:transform .15s;letter-spacing:.2px}
+.btn small{display:block;font-weight:500;font-size:.72rem;opacity:.92;letter-spacing:0}
+.btn:active{transform:scale(.97)}
+.btn.wa{background:linear-gradient(135deg,#25d366,#128c4a);box-shadow:0 10px 22px rgba(18,140,74,.32)}
+.btn.rose{background:linear-gradient(135deg,var(--rose),var(--rose-d));box-shadow:0 10px 22px rgba(138,70,82,.32)}
+.pulse{animation:pl 1.8s infinite}
+@keyframes pl{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+.cta{padding:16px}
+.note{text-align:center;font-size:.74rem;color:var(--muted);margin-top:8px}
 
-/* problem / benefit */
-.pain{background:var(--rose-soft)}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;padding:14px 10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust div{text-align:center;font-size:.66rem;font-weight:700;color:var(--muted);line-height:1.3}
+.trust i{display:block;font-style:normal;font-size:1.4rem;margin-bottom:3px}
+
+/* proof strip */
+.proof{display:none;justify-content:center;gap:18px;padding:14px 16px;background:var(--gold-s);font-size:.8rem;text-align:center}
+.proof b{display:block;font-size:1.2rem;color:var(--ink)}
+
+/* pain */
 .pain ul{list-style:none;display:grid;gap:10px}
-.pain li{background:#fff;border-radius:12px;padding:12px 14px;font-size:.92rem;display:flex;gap:10px}
-.pain li::before{content:"😩"}
-.answer{text-align:center;margin-top:18px;font-weight:600}
-.benefits{display:grid;gap:12px}
-.benefit{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line);border-radius:14px;padding:14px}
-.benefit .ic{flex:0 0 44px;height:44px;border-radius:12px;background:var(--rose-soft);display:flex;align-items:center;justify-content:center;font-size:1.3rem}
-.benefit h3{font-size:.98rem}
-.benefit p{font-size:.85rem;color:var(--muted)}
+.pain li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:.9rem;display:flex;gap:10px;align-items:flex-start}
+.pain li::before{content:"✕";flex:0 0 22px;height:22px;border-radius:50%;background:#ffe3e7;color:var(--red);font-weight:900;font-size:.72rem;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.punch{margin-top:18px;text-align:center;font-family:var(--serif);font-size:1.25rem;line-height:1.3}
+.punch em{color:var(--rose)}
+
+/* edukasi */
+.edu{background:var(--rose-s)}
+.tip{background:#fff;border-radius:16px;padding:14px;margin-bottom:10px;display:flex;gap:12px}
+.tip .no{flex:0 0 32px;height:32px;border-radius:10px;background:var(--ink);color:var(--gold);font-weight:900;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.tip h3{font-size:.93rem;margin-bottom:2px}
+.tip p{font-size:.83rem;color:var(--muted)}
+.tip .ok{display:inline-block;margin-top:6px;font-size:.72rem;font-weight:800;color:var(--green);background:#e6f6ec;padding:3px 9px;border-radius:6px}
+.edu-end{text-align:center;font-weight:700;margin-top:14px;font-size:.95rem}
+
+/* math */
+.big{text-align:center;margin:4px 0 18px}
+.big .n{font-size:3.1rem;font-weight:900;color:var(--gold);line-height:1}
+.big .t{font-size:.84rem;color:#c8bcbe}
+.vs{display:grid;gap:9px}
+.vr{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);border-radius:14px;padding:12px 14px;font-size:.87rem}
+.vr .e{font-size:1.45rem}
+.vr .d{flex:1}
+.vr .d small{display:block;color:#a99ea0;font-size:.73rem}
+.vr .p{font-weight:800;white-space:nowrap}
+.vr.win{background:linear-gradient(135deg,var(--rose),var(--rose-d));border:0}
+.vr.win small{color:#f5dfe2}
+.mfoot{text-align:center;margin-top:16px;font-size:.92rem}
+.mfoot b{color:var(--gold)}
+
+/* compare */
+.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:.8rem;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.cmp th,.cmp td{padding:10px 6px;text-align:center;border-bottom:1px solid var(--line)}
+.cmp tr:last-child td{border-bottom:0}
+.cmp th{font-size:.72rem;background:#faf5f4}
+.cmp td:first-child,.cmp th:first-child{text-align:left;color:var(--muted);font-weight:500;padding-left:10px}
+.cmp .us{background:var(--rose-s);font-weight:800;color:var(--rose-d)}
+.cmp th.us{background:var(--rose);color:#fff}
+.y{color:var(--green);font-weight:800}.x{color:#c4b7b9}
+
+/* benefits */
+.bens{display:grid;gap:10px}
+.ben{display:flex;gap:13px;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:14px}
+.ben .ic{flex:0 0 44px;height:44px;border-radius:13px;background:var(--rose-s);display:flex;align-items:center;justify-content:center;font-size:1.3rem}
+.ben h3{font-size:.95rem;margin-bottom:2px}
+.ben p{font-size:.83rem;color:var(--muted)}
 
 /* gallery */
-.gallery-main{border-radius:16px;overflow:hidden}
+.gm{border-radius:18px;overflow:hidden;aspect-ratio:1/1;background:var(--rose-s)}
+.gm img{width:100%;height:100%;object-fit:cover;transition:opacity .2s}
 .thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
-.thumbs img{border-radius:10px;cursor:pointer;border:2px solid transparent;aspect-ratio:1;object-fit:cover}
-.thumbs img.on{border-color:var(--rose)}
+.thumbs img{border-radius:12px;cursor:pointer;border:2.5px solid transparent;aspect-ratio:1;object-fit:cover;opacity:.7;width:100%}
+.thumbs img.on{border-color:var(--rose);opacity:1}
+.colors{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:22px}
+.col{text-align:center;font-size:.66rem;font-weight:600;cursor:pointer;border:0;background:none;font-family:inherit;color:inherit;padding:4px 0}
+.dot{width:40px;height:40px;border-radius:50%;margin:0 auto 5px;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.col.on .dot{box-shadow:0 0 0 2.5px var(--rose)}
+.col.on{color:var(--rose-d);font-weight:800}
 
-/* colors */
-.colors{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
-.color{text-align:center;font-size:.72rem;font-weight:500}
-.dot{width:42px;height:42px;border-radius:50%;margin:0 auto 6px;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
-
-/* spec */
-table.spec{width:100%;border-collapse:collapse;font-size:.9rem}
-.spec td{padding:10px 8px;border-bottom:1px solid var(--line)}
-.spec td:first-child{color:var(--muted);width:42%}
-
-/* testimonials */
-.testi-grid{display:grid;gap:12px}
-.testi{border:1px solid var(--line);border-radius:14px;padding:14px}
-.testi-head{display:flex;align-items:center;gap:10px;margin-bottom:6px}
-.avatar{width:38px;height:38px;border-radius:50%;background:var(--rose);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
-.testi-head b{font-size:.9rem;display:block}
-.testi-head small{color:var(--muted);font-size:.75rem}
+/* testimoni */
+.testi{display:none}
+.tg{display:grid;gap:12px}
+.tc{background:#fff;border-radius:16px;padding:14px;border:1px solid var(--line);position:relative}
+.tc::before{content:"“";position:absolute;top:-8px;right:14px;font-family:var(--serif);font-size:4rem;color:var(--blush);line-height:1}
+.th{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.av{width:38px;height:38px;border-radius:50%;background:var(--rose);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.th b{font-size:.9rem;display:block}
+.th small{color:var(--green);font-size:.72rem;font-weight:700}
 .stars{color:#f5a623;font-size:.85rem;letter-spacing:1px}
-.testi p{font-size:.88rem}
-.testi img{border-radius:10px;margin-top:8px}
+.tc p{font-size:.9rem;font-weight:500}
+.tc img{border-radius:10px;margin-top:8px;width:100%}
 
-/* guarantee */
-.guarantee{background:var(--ink);color:#fff;text-align:center}
-.guarantee h2{color:#fff}
-.guarantee .seal{font-size:3rem}
-.guarantee p{opacity:.85;font-size:.92rem}
+/* policy */
+.pol{background:var(--gold-s)}
+.pl{display:grid;gap:10px}
+.pi{background:#fff;border-radius:16px;padding:14px;display:flex;gap:12px;border:1px solid #efe3c9}
+.pi .ic{font-size:1.5rem;line-height:1}
+.pi b{display:block;font-size:.92rem}
+.pi span{font-size:.82rem;color:var(--muted)}
+.pi.red{border-color:#ffd0d7;background:#fff7f8}
 
 /* faq */
-details{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:10px}
-summary{font-weight:600;cursor:pointer;font-size:.92rem}
-details p{margin-top:8px;font-size:.88rem;color:var(--muted)}
+details{border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:9px;background:#fff}
+summary{font-weight:700;cursor:pointer;font-size:.9rem;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--rose);font-size:1.25rem;line-height:1}
+details[open] summary::after{content:"−"}
+details p{margin-top:8px;font-size:.86rem;color:var(--muted)}
 
-/* order form */
-.order{background:var(--rose-soft)}
-.form{background:#fff;border-radius:16px;padding:18px;box-shadow:0 6px 24px rgba(0,0,0,.06)}
-.form label{display:block;font-size:.82rem;font-weight:600;margin:12px 0 4px}
-.form input,.form select,.form textarea{width:100%;font:inherit;font-size:.92rem;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#fff}
-.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--rose);border-color:transparent}
+/* closing */
+.two{display:grid;gap:10px}
+.opt{border-radius:16px;padding:16px;font-size:.88rem}
+.opt b{display:block;font-size:.98rem;margin-bottom:4px}
+.opt.a{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);color:#c8bcbe}
+.opt.b{background:linear-gradient(135deg,var(--rose),var(--rose-d))}
+.stack{margin:18px 0 0;background:rgba(255,255,255,.06);border-radius:16px;padding:14px 16px;font-size:.88rem}
+.stack div{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-bottom:1px dashed rgba(255,255,255,.12)}
+.stack div:last-child{border:0;font-weight:900;font-size:1.05rem;color:var(--gold);padding-top:9px}
+
+/* order */
+.order{background:var(--rose-s)}
+.form{background:#fff;border-radius:20px;padding:18px 16px;box-shadow:0 8px 28px rgba(0,0,0,.07)}
+.form label{display:block;font-size:.8rem;font-weight:700;margin:14px 0 5px}
+.form input,.form textarea{width:100%;font-family:inherit;font-size:16px;padding:12px 13px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);-webkit-appearance:none;appearance:none}
+.form input:focus,.form textarea:focus{outline:none;border-color:var(--rose)}
+.pick{display:grid;grid-template-columns:repeat(5,1fr);gap:5px}
+.pick button{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:7px 1px 5px;font-family:inherit;font-size:.6rem;cursor:pointer;color:var(--ink);line-height:1.2}
+.pick .dot{width:26px;height:26px;margin-bottom:4px;border-width:2px}
+.pick button.on{border-color:var(--rose);background:var(--rose-s);font-weight:800}
 .qty{display:flex;align-items:center;gap:10px}
-.qty button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:1.2rem;cursor:pointer}
-.qty input{width:60px;text-align:center}
-.summary{margin:16px 0;border-top:1px dashed var(--line);padding-top:12px;font-size:.9rem}
-.summary div{display:flex;justify-content:space-between;padding:3px 0}
-.summary .total{font-weight:700;font-size:1.1rem;color:var(--red)}
-.err{color:var(--red);font-size:.8rem;margin-top:8px;display:none}
+.qty button{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:1.25rem;cursor:pointer;color:var(--ink)}
+.qty input{width:64px;text-align:center;font-weight:800}
+.hint{font-size:.74rem;color:var(--rose-d);margin-top:6px}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pay button{border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:10px 6px;font-family:inherit;font-size:.82rem;font-weight:700;cursor:pointer;color:var(--ink);line-height:1.3}
+.pay button small{display:block;font-weight:400;font-size:.68rem;color:var(--muted)}
+.pay button.on{border-color:var(--rose);background:var(--rose-s)}
+.commit{display:flex;gap:10px;align-items:flex-start;margin-top:16px;background:#fff7f8;border:1.5px solid #ffd0d7;border-radius:12px;padding:12px;font-size:.8rem;font-weight:500;cursor:pointer}
+.commit input{width:20px;height:20px;flex:0 0 20px;margin-top:1px;accent-color:var(--red);-webkit-appearance:checkbox;appearance:auto}
+.sum{margin:16px 0 14px;border-top:1px dashed var(--line);padding-top:12px;font-size:.88rem}
+.sum div{display:flex;justify-content:space-between;padding:3px 0}
+.sum .tot{font-weight:900;font-size:1.18rem;color:var(--red);padding-top:8px}
+.err{color:var(--red);font-size:.8rem;margin-top:10px;display:none;text-align:center;font-weight:700}
+.safe{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:12px;font-size:.72rem;color:var(--muted)}
 
-footer{text-align:center;font-size:.75rem;color:var(--muted);padding:24px 18px}
+.ps{font-size:.9rem}
+.ps p{margin-bottom:10px}
+.ps b{color:var(--rose-d)}
+footer{text-align:center;font-size:.72rem;color:var(--muted);padding:20px 16px 26px}
 
-/* sticky bar */
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
-.sticky-in{max-width:560px;margin:0 auto;display:flex;align-items:center;gap:12px;padding:10px 14px}
-.sticky .p{flex:1;line-height:1.2}
-.sticky .p s{color:var(--muted);font-size:.75rem}
-.sticky .p b{display:block;color:var(--red);font-size:1.15rem}
-.sticky .btn{width:auto;padding:12px 22px;font-size:.95rem}
+/* sticky */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08);padding-bottom:var(--safe);transform:translateY(110%);transition:transform .3s}
+.sticky.show{transform:none}
+.si{max-width:520px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:9px 12px}
+.si .p{flex:1;line-height:1.2;min-width:0}
+.si .p s{color:var(--muted);font-size:.72rem}
+.si .p b{display:block;color:var(--red);font-size:1.15rem}
+.si .p small{font-size:.66rem;color:var(--red);font-weight:700}
+.si .btn{width:auto;padding:13px 18px;font-size:.92rem;white-space:nowrap}
 
-/* toast popup */
-.toast{position:fixed;left:12px;bottom:92px;z-index:50;max-width:320px;background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:10px 12px;display:flex;gap:10px;align-items:center;transform:translateX(-120%);transition:transform .45s cubic-bezier(.2,.9,.3,1.2)}
-.toast.show{transform:translateX(0)}
-.toast img{width:48px;height:48px;border-radius:10px;object-fit:cover}
-.toast .t{font-size:.8rem;line-height:1.35}
-.toast .t b{color:var(--ink)}
-.toast .t small{color:var(--muted);display:block;font-size:.7rem}
-.toast .x{position:absolute;top:2px;right:8px;font-size:.9rem;color:var(--muted);cursor:pointer;border:0;background:none}
+/* toast */
+.toast{position:fixed;left:10px;bottom:calc(84px + var(--safe));z-index:50;max-width:310px;background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.18);padding:9px 30px 9px 10px;display:flex;gap:10px;align-items:center;transform:translateX(-130%);transition:transform .45s cubic-bezier(.2,.9,.3,1.2)}
+.toast.show{transform:none}
+.toast img{width:44px;height:44px;border-radius:10px;object-fit:cover}
+.toast .t{font-size:.77rem;line-height:1.35}
+.toast .t small{color:var(--muted);display:block;font-size:.67rem}
+.toast .xx{position:absolute;top:2px;right:8px;font-size:1rem;color:var(--muted);cursor:pointer;border:0;background:none;pointer-events:auto}
+
+.rv{opacity:0;transform:translateY(16px);transition:opacity .55s,transform .55s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.pulse,.mq{animation:none}.rv{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div class="topbar">🔥 PROMO <b>DISKON 50%</b> + <b>GRATIS ONGKIR</b> se-Indonesia — stok promo terbatas</div>
+<div class="top"><span class="mq">⚠️ STOK PROMO TERBATAS &nbsp;•&nbsp; 🔥 CUMA Rp149.000 &nbsp;•&nbsp; 🚚 GRATIS ONGKIR SE-INDONESIA &nbsp;•&nbsp; 💵 BISA COD &nbsp;•&nbsp; 🎁 FREE BOX</span></div>
 
 <div class="wrap">
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-img">
-    <img src="1.jpeg" alt="Jam serut wanita rose gold rantai bunga kristal">
-    <div class="badge-off">50%<small>OFF</small></div>
+  <div class="himg">
+    <img src="img/1-720.jpg" width="720" height="711" alt="Jam serut wanita rose gold rantai bunga kristal" fetchpriority="high" decoding="async">
+    <div class="badge">50%<small>OFF</small></div>
+    <div class="hpill"><span>✨ Model rantai bunga kristal · 5 warna</span></div>
   </div>
-  <div class="hero-text">
-    <span class="eyebrow">✨ Koleksi Terbaru 2026</span>
-    <h1>Jam Serut Mewah Rantai Bunga — Tampil Elegan Tanpa Harus Mahal</h1>
-    <p class="sub">Detail kristal daun yang berkilau, tali serut yang pas di semua ukuran tangan. Cocok buat ngantor, kondangan, sampai jadi kado spesial.</p>
+  <div class="htxt">
+    <span class="warn">⚠️ JANGAN SCROLL DULU — BACA INI 10 DETIK</span>
+    <h1>Bikin Tangan Kamu Jadi <em>Pusat Perhatian</em> — Cuma Modal Rp149 Ribu</h1>
+    <p class="sub">Jam serut rantai bunga berhias kristal yang <b>berkilau tiap tangan bergerak</b>. Tinggal tarik, langsung pas. <b>Nggak perlu potong rantai, nggak perlu ke tukang servis.</b></p>
   </div>
-  <div class="price-box">
-    <div class="price-old">Harga normal Rp298.000</div>
-    <div class="price-new">Rp149.000</div>
-    <div class="price-tags">
-      <span class="tag r">Hemat Rp149.000</span>
-      <span class="tag g">🚚 Gratis Ongkir</span>
-      <span class="tag b">💵 Bisa COD</span>
-    </div>
+  <div class="price">
+    <div class="o">Harga normal <s id="coret1">Rp298.000</s></div>
+    <div class="n">Rp149.000</div>
+    <div class="d">Cuma <b>± Rp408/hari</b> kalau dipakai setahun</div>
   </div>
-  <div class="countdown">
-    <p>⏰ Harga promo berakhir dalam:</p>
+  <div class="stock" id="stockBox">
+    <div class="t"><span>🔥 Stok harga promo</span><span id="stockTxt"></span></div>
+    <div class="bar"><i id="stockBar"></i></div>
+  </div>
+  <div class="cdw">
+    <p>⏰ Harga promo hari ini berakhir dalam</p>
     <div class="cd"><div><b id="h">00</b><span>Jam</span></div><div><b id="m">00</b><span>Menit</span></div><div><b id="s">00</b><span>Detik</span></div></div>
   </div>
-  <div class="cta-area"><a href="#order" class="btn pulse">🛒 PESAN SEKARANG – Rp149.000</a></div>
-  <div class="trust">
-    <div><i>🚚</i>Gratis Ongkir</div>
-    <div><i>💵</i>Bayar di Tempat</div>
-    <div><i>🔄</i>Garansi Tukar</div>
-    <div><i>🎁</i>Free Box</div>
+  <div class="cta">
+    <a href="#order" class="btn pulse">🛒 AMANKAN PUNYAKU SEKARANG<small>Terima barang dulu, baru bayar (COD)</small></a>
   </div>
+  <div class="trust">
+    <div><i>🚚</i>Gratis<br>Ongkir</div>
+    <div><i>💵</i>Bayar di<br>Tempat</div>
+    <div><i>🛡️</i>Ganti Baru<br>Jika Rusak</div>
+    <div><i>🎁</i>Free<br>Box</div>
+  </div>
+  <div class="proof" id="proof"></div>
 </section>
 
 <!-- PAIN -->
-<section class="pain">
-  <h2>Pernah Ngerasa <span>Kayak Gini?</span></h2>
+<section class="pain rv">
+  <span class="kick">Jujur aja…</span>
+  <h2>Pernah Ngerasa <em>Kayak Gini?</em></h2>
+  <p class="lead">Kalau 1 aja kamu ngangguk, halaman ini memang buat kamu.</p>
   <ul>
-    <li>Pengen kelihatan rapi &amp; classy, tapi aksesoris yang ada itu-itu aja</li>
-    <li>Jam rantai biasa kegedean, harus potong mata rantai di tukang servis</li>
-    <li>Jam yang bagus harganya bikin mikir dua kali</li>
-    <li>Bingung cari kado yang manis buat ibu, pacar, atau sahabat</li>
+    <li>Outfit udah rapi, tapi tangan kelihatan kosong &amp; biasa aja</li>
+    <li>Beli jam rantai, ternyata kegedean — harus potong mata rantai di tukang servis</li>
+    <li>Lihat jam yang cantik di mall, begitu lihat harganya langsung mundur</li>
+    <li>Mau kasih kado ke ibu / pasangan / sahabat, tapi bingung yang berkesan tapi nggak bikin bangkrut</li>
   </ul>
-  <p class="answer">Jam Serut Mewah ini jawabannya 👇</p>
+  <p class="punch">Masalahnya bukan di kamu.<br>Kamu cuma <em>belum ketemu jam yang tepat.</em></p>
 </section>
 
-<!-- BENEFITS -->
-<section>
-  <h2>Kenapa Banyak Wanita <span>Jatuh Cinta?</span></h2>
-  <div class="benefits">
-    <div class="benefit"><div class="ic">💎</div><div><h3>Kristal Daun Berkilau</h3><p>Detail rantai bunga berhias kristal yang memantulkan cahaya — kelihatan mewah di foto maupun aslinya.</p></div></div>
-    <div class="benefit"><div class="ic">🎚️</div><div><h3>Tali Serut, Pas di Semua Tangan</h3><p>Tinggal tarik untuk mengatur ukuran. Nggak perlu potong rantai, nggak longgar, nggak sesak.</p></div></div>
-    <div class="benefit"><div class="ic">⏱️</div><div><h3>Mesin Quartz Akurat</h3><p>Jarum presisi dengan angka jelas, mudah dibaca, tetap simpel dan elegan.</p></div></div>
-    <div class="benefit"><div class="ic">👗</div><div><h3>Cocok untuk Semua Gaya</h3><p>Kasual, kantor, hijab, sampai acara formal — tetap masuk dan bikin outfit naik kelas.</p></div></div>
-    <div class="benefit"><div class="ic">🎁</div><div><h3>Siap Jadi Kado</h3><p>Dikemas rapi dalam box, tinggal kasih ke orang tersayang.</p></div></div>
+<!-- EDUKASI -->
+<section class="edu rv">
+  <span class="kick">Wajib tahu sebelum beli jam di mana pun</span>
+  <h2>5 Ciri Jam Serut Wanita <em>yang Worth It</em></h2>
+  <p class="lead">Simpan baik-baik. Biar nggak nyesel beli jam yang cuma cantik di foto.</p>
+  <div class="tip"><div class="no">1</div><div><h3>Ukuran bisa diatur tanpa alat</h3><p>Jam rantai biasa harus dipotong. Kalau salah potong, nggak bisa balik lagi.</p><span class="ok">✓ Jam Serut Mewah: tinggal tarik</span></div></div>
+  <div class="tip"><div class="no">2</div><div><h3>Ornamen yang menangkap cahaya</h3><p>Yang bikin jam kelihatan "mahal" itu kilaunya, bukan ukurannya.</p><span class="ok">✓ Rantai bunga berhias kristal</span></div></div>
+  <div class="tip"><div class="no">3</div><div><h3>Dial bersih &amp; angka jelas</h3><p>Jam cantik tapi susah dibaca = cuma jadi pajangan.</p><span class="ok">✓ Dial bulat, angka arab, mesin quartz</span></div></div>
+  <div class="tip"><div class="no">4</div><div><h3>Bisa masuk ke banyak gaya</h3><p>Jam yang cuma cocok buat satu outfit itu boros.</p><span class="ok">✓ Kantor, hijab, kasual, kondangan</span></div></div>
+  <div class="tip"><div class="no">5</div><div><h3>Penjual berani COD &amp; ganti rusak</h3><p>Penjual yang yakin sama barangnya nggak takut kamu cek dulu.</p><span class="ok">✓ COD + ganti baru jika rusak</span></div></div>
+  <p class="edu-end">5 dari 5 ✓ — dan harganya cuma <span class="hl">Rp149.000</span>.</p>
+  <div class="cta" style="padding:16px 0 0"><a href="#order" class="btn rose">Oke, Saya Mau Yang Ini →</a></div>
+</section>
+
+<!-- MATH -->
+<section class="dark rv">
+  <span class="kick">Masih mikir mahal?</span>
+  <h2>Yuk <em>Hitung Bareng</em></h2>
+  <p class="lead">Rp149.000 itu sebenarnya seberapa sih?</p>
+  <div class="big"><div class="n">Rp408</div><div class="t">per hari · dipakai tiap hari selama 1 tahun</div></div>
+  <div class="vs">
+    <div class="vr"><span class="e">☕</span><div class="d">4–5 gelas kopi kekinian<small>habis 15 menit, besok udah lupa</small></div><span class="p">±Rp150rb</span></div>
+    <div class="vr"><span class="e">🍝</span><div class="d">1x makan berdua di cafe<small>kenyangnya cuma beberapa jam</small></div><span class="p">±Rp150rb</span></div>
+    <div class="vr"><span class="e">💅</span><div class="d">1x nail art di salon<small>2–3 minggu udah luntur</small></div><span class="p">±Rp150rb</span></div>
+    <div class="vr win"><span class="e">⌚</span><div class="d">Jam Serut Mewah<small>dipakai tiap hari, outfit langsung naik kelas</small></div><span class="p">Rp149rb</span></div>
   </div>
+  <p class="mfoot">Uangnya sama. Bedanya: yang ini <b>nempel di tangan kamu setiap hari.</b></p>
 </section>
 
-<!-- GALLERY -->
-<section style="padding-top:0">
-  <h2>Lihat Lebih <span>Dekat</span></h2>
-  <div class="gallery-main"><img id="mainImg" src="3.jpeg" alt="Pilihan warna jam serut"></div>
-  <div class="thumbs">
-    <img src="3.jpeg" class="on" alt="Semua warna">
-    <img src="1.jpeg" alt="Rose gold pink">
-    <img src="2.jpeg" alt="Silver">
-  </div>
-</section>
-
-<!-- COLORS -->
-<section style="padding-top:0">
-  <h2>Pilih <span>Warna Favoritmu</span></h2>
-  <div class="colors">
-    <div class="color"><div class="dot" style="background:linear-gradient(135deg,#f3c6c9,#d39a8d)"></div>Rose Pink</div>
-    <div class="color"><div class="dot" style="background:linear-gradient(135deg,#f2f2f2,#b9b9b9)"></div>Silver</div>
-    <div class="color"><div class="dot" style="background:linear-gradient(135deg,#2bb39a,#d39a8d)"></div>Hijau Tosca</div>
-    <div class="color"><div class="dot" style="background:linear-gradient(135deg,#444,#c9a45c)"></div>Hitam Gold</div>
-    <div class="color"><div class="dot" style="background:linear-gradient(135deg,#c0202c,#d39a8d)"></div>Merah Ruby</div>
-  </div>
-</section>
-
-<!-- SPEC -->
-<section style="padding-top:0">
-  <h2>Spesifikasi <span>Produk</span></h2>
-  <table class="spec">
-    <tr><td>Model</td><td>Jam tangan serut wanita, rantai bunga</td></tr>
-    <tr><td>Mesin</td><td>Quartz (baterai)</td></tr>
-    <tr><td>Bahan</td><td>Alloy / stainless + kristal</td></tr>
-    <tr><td>Bentuk dial</td><td>Bulat, angka arab</td></tr>
-    <tr><td>Tali</td><td>Rantai serut, ukuran bisa diatur</td></tr>
-    <tr><td>Kelengkapan</td><td>Jam + box</td></tr>
+<!-- COMPARE -->
+<section class="rv">
+  <span class="kick">Bandingkan sendiri</span>
+  <h2>Kenapa <em>Harus Yang Ini?</em></h2>
+  <p class="lead">Fitur jam butik, harga jauh di bawahnya.</p>
+  <table class="cmp">
+    <tr><th></th><th>Jam rantai biasa</th><th>Jam butik</th><th class="us">Jam Serut Mewah</th></tr>
+    <tr><td>Atur ukuran</td><td class="x">Potong rantai</td><td class="x">Potong rantai</td><td class="us">Tinggal tarik</td></tr>
+    <tr><td>Detail kristal</td><td class="x">✕</td><td class="y">✓</td><td class="us y">✓</td></tr>
+    <tr><td>Sekaligus gelang</td><td class="x">✕</td><td class="x">✕</td><td class="us y">✓</td></tr>
+    <tr><td>Bisa COD</td><td class="y">✓</td><td class="x">Jarang</td><td class="us y">✓</td></tr>
+    <tr><td>Kisaran harga</td><td>Rp100rb+</td><td>Rp500rb+</td><td class="us">Rp149rb</td></tr>
   </table>
 </section>
 
-<!-- CTA mid -->
-<section class="cta-area" style="padding-top:0"><a href="#order" class="btn pulse">💖 AMBIL PROMO 50% SEKARANG</a></section>
-
-<!-- TESTIMONI (otomatis tersembunyi kalau belum ada data) -->
-<section id="testiSection" style="display:none">
-  <h2>Kata <span>Mereka</span> yang Sudah Pakai</h2>
-  <div class="testi-grid" id="testiGrid"></div>
+<!-- BENEFITS + GALLERY -->
+<section class="rv" style="padding-top:4px">
+  <span class="kick">Yang kamu dapat</span>
+  <h2>Sekali Pakai, <em>Langsung Jatuh Cinta</em></h2>
+  <p class="lead">Simpel, manis, dan kelihatan mahal.</p>
+  <div class="bens">
+    <div class="ben"><div class="ic">💎</div><div><h3>Kilau Kristal di Setiap Gerakan</h3><p>Rantai bunga kristal memantulkan cahaya — cantik di foto, lebih cantik lagi aslinya.</p></div></div>
+    <div class="ben"><div class="ic">🎚️</div><div><h3>Pas di Semua Ukuran Tangan</h3><p>Tarik untuk kencangkan, tarik balik untuk longgarkan. Tangan kecil atau besar, semua pas.</p></div></div>
+    <div class="ben"><div class="ic">📿</div><div><h3>2 in 1: Jam + Gelang Perhiasan</h3><p>Nggak perlu beli gelang lagi — satu ini udah cukup bikin tangan kelihatan "full".</p></div></div>
+    <div class="ben"><div class="ic">🎁</div><div><h3>Langsung Siap Jadi Kado</h3><p>Dikemas rapi dengan box. Tinggal kasih, nggak perlu repot bungkus.</p></div></div>
+  </div>
 </section>
 
-<!-- GUARANTEE -->
-<section class="guarantee">
-  <div class="seal">🛡️</div>
-  <h2>Belanja Tanpa Risiko</h2>
-  <p>Barang rusak atau tidak sesuai pesanan? Kami ganti baru. Cukup kirim video unboxing ke admin. Bisa bayar di tempat (COD) — terima barang dulu, baru bayar.</p>
+<section class="rv" style="padding-top:4px">
+  <h2>Lihat Lebih <em>Dekat</em></h2>
+  <p class="lead">Ketuk foto kecil untuk memperbesar.</p>
+  <div class="gm"><img id="mainImg" src="img/3-720.jpg" width="720" height="711" loading="lazy" decoding="async" alt="Pilihan warna jam serut"></div>
+  <div class="thumbs">
+    <img src="img/3-160.jpg" data-big="img/3-720.jpg" class="on" width="160" height="158" loading="lazy" alt="Semua warna">
+    <img src="img/1-160.jpg" data-big="img/1-720.jpg" width="160" height="158" loading="lazy" alt="Rose pink">
+    <img src="img/2-160.jpg" data-big="img/2-720.jpg" width="160" height="158" loading="lazy" alt="Silver">
+  </div>
+  <div class="colors" id="colorRow"></div>
+  <p class="note">5 warna, harga sama. Bingung? <b>Rose Pink</b> &amp; <b>Silver</b> paling gampang dipadukan.</p>
+</section>
+
+<!-- TESTIMONI (muncul otomatis kalau sudah diisi) -->
+<section class="testi" id="testiSection" style="background:var(--rose-s)">
+  <span class="kick">Bukan kata kami — kata mereka</span>
+  <h2>Yang Udah Pakai <em>Ngomong Apa?</em></h2>
+  <p class="lead">Ulasan asli dari pembeli.</p>
+  <div class="tg" id="testiGrid"></div>
+</section>
+
+<!-- POLICY: ANTI PHP & RETUR -->
+<section class="pol rv">
+  <span class="kick">Aturan main yang adil</span>
+  <h2>Kami Serius, <em>Kamu Juga Ya</em></h2>
+  <p class="lead">Biar promo ini tetap bisa jalan untuk semua orang.</p>
+  <div class="pl">
+    <div class="pi"><span class="ic">🔍</span><p><b>QC 2x &amp; video packing</b><span>Setiap jam dicek jarum, kristal &amp; tali serutnya sebelum dikirim.</span></p></div>
+    <div class="pi"><span class="ic">🛡️</span><p><b>Rusak / salah kirim? Ganti baru</b><span>Wajib kirim video unboxing dari paket masih tersegel. Tanpa video, klaim tidak bisa diproses.</span></p></div>
+    <div class="pi red"><span class="ic">🚫</span><p><b>Bukan untuk iseng / PHP</b><span>Setiap paket COD sudah kami bayar ongkir kirimnya. Pesan hanya kalau kamu benar-benar siap menerima &amp; membayar.</span></p></div>
+    <div class="pi red"><span class="ic">↩️</span><p><b>Tidak menerima retur karena "berubah pikiran"</b><span>Lihat foto, warna &amp; detail baik-baik sebelum pesan. Tanya admin dulu kalau ragu — gratis.</span></p></div>
+  </div>
 </section>
 
 <!-- FAQ -->
-<section>
-  <h2>Pertanyaan yang <span>Sering Ditanya</span></h2>
-  <details><summary>Apakah ukurannya muat di tangan saya?</summary><p>Muat. Talinya model serut, jadi bisa ditarik untuk menyesuaikan pergelangan kecil maupun besar.</p></details>
-  <details><summary>Bisa bayar di tempat (COD)?</summary><p>Bisa. Pilih metode COD di form pemesanan, bayar ke kurir saat barang sampai.</p></details>
-  <details><summary>Berapa lama pengiriman?</summary><p>Rata-rata 2–5 hari kerja tergantung lokasi. Ongkir gratis ke seluruh Indonesia.</p></details>
-  <details><summary>Kalau barang rusak gimana?</summary><p>Kirim video unboxing ke admin, kami ganti dengan unit baru.</p></details>
-  <details><summary>Apakah tahan air?</summary><p>Tahan cipratan ringan. Hindari dipakai mandi, berenang, atau direndam.</p></details>
+<section class="rv">
+  <span class="kick">Masih ada yang ganjel?</span>
+  <h2>Semua Keraguan, <em>Dijawab</em></h2>
+  <p class="lead">Biar kamu nggak perlu mikir dua kali.</p>
+  <details><summary>Muat nggak di tangan saya?</summary><p>Muat. Talinya model serut — tinggal tarik untuk pergelangan kecil maupun besar.</p></details>
+  <details><summary>Takut barangnya beda sama foto…</summary><p>Itu sebabnya kami kasih COD: barang sampai dulu, baru kamu bayar ke kurir. Kalau rusak / salah kirim, kirim video unboxing, kami ganti baru.</p></details>
+  <details><summary>Berapa lama sampai?</summary><p>Rata-rata 2–5 hari kerja tergantung lokasi. Ongkir gratis ke seluruh Indonesia.</p></details>
+  <details><summary>Tahan air?</summary><p>Tahan cipratan ringan. Lepas saat mandi, berenang, atau cuci piring supaya kilaunya awet.</p></details>
+  <details><summary>Nanti aja deh belinya…</summary><p>Boleh, tapi harga Rp149.000 &amp; gratis ongkir cuma berlaku selama stok promo masih ada. Setelah habis, kembali ke harga normal.</p></details>
+  <details><summary>Bisa pesan beberapa warna?</summary><p>Bisa. Pesan satu warna lewat form, lalu tulis warna tambahan saat chat dengan admin.</p></details>
 </section>
 
-<!-- ORDER FORM -->
+<!-- CLOSING -->
+<section class="dark rv">
+  <span class="kick">Keputusan ada di tanganmu</span>
+  <h2>Sekarang Kamu Punya <em>2 Pilihan</em></h2>
+  <p class="lead">Dua-duanya sama-sama keputusan. Hasilnya yang beda.</p>
+  <div class="two">
+    <div class="opt a"><b>❌ Pilihan 1: Tutup halaman ini</b>Tangan tetap kelihatan biasa. Besok kepikiran lagi, tapi promonya mungkin udah habis.</div>
+    <div class="opt b"><b>✅ Pilihan 2: Pesan sekarang, bayar nanti</b>Isi form 30 detik. 2–5 hari lagi jamnya sampai, kamu cek, baru bayar ke kurir.</div>
+  </div>
+  <div class="stack">
+    <div><span>⌚ Jam Serut Mewah rantai bunga</span><span>✓</span></div>
+    <div><span>🎁 Box siap kado</span><span>✓</span></div>
+    <div><span>🚚 Ongkir ke seluruh Indonesia</span><span>GRATIS</span></div>
+    <div><span>💵 Bayar di tempat (COD)</span><span>✓</span></div>
+    <div><span>🛡️ Ganti baru jika rusak</span><span>✓</span></div>
+    <div><span>Semua ini cuma</span><span>Rp149.000</span></div>
+  </div>
+  <div class="cta" style="padding:18px 0 0"><a href="#order" class="btn pulse">🔥 SAYA PILIH NOMOR 2<small>Pesan sekarang, bayar saat barang sampai</small></a></div>
+</section>
+
+<!-- ORDER -->
 <section class="order" id="order">
-  <h2>Form <span>Pemesanan</span></h2>
-  <form class="form" id="orderForm" novalidate>
+  <span class="kick">Tinggal 1 langkah lagi</span>
+  <h2>Isi Form, <em>Selesai!</em></h2>
+  <p class="lead">Cuma 30 detik. Pesanan langsung terkirim ke WhatsApp admin.</p>
+  <form class="form" id="orderForm" novalidate autocomplete="on">
+    <label>Pilih Warna</label>
+    <div class="pick" id="pickRow"></div>
     <label for="nama">Nama Lengkap</label>
-    <input id="nama" required placeholder="Contoh: Siti Aminah">
+    <input id="nama" required autocomplete="name" placeholder="Contoh: Siti Aminah">
     <label for="hp">No. WhatsApp</label>
-    <input id="hp" type="tel" required placeholder="08xxxxxxxxxx">
+    <input id="hp" type="tel" required autocomplete="tel" inputmode="numeric" placeholder="08xxxxxxxxxx">
     <label for="alamat">Alamat Lengkap</label>
-    <textarea id="alamat" rows="3" required placeholder="Jalan, RT/RW, Kelurahan, Kecamatan, Kota, Kode Pos"></textarea>
-    <label for="warna">Pilih Warna</label>
-    <select id="warna">
-      <option>Rose Pink</option><option>Silver</option><option>Hijau Tosca</option><option>Hitam Gold</option><option>Merah Ruby</option>
-    </select>
+    <textarea id="alamat" rows="3" required autocomplete="street-address" placeholder="Jalan, RT/RW, Kelurahan, Kecamatan, Kota, Kode Pos"></textarea>
     <label>Jumlah</label>
-    <div class="qty"><button type="button" id="minus">−</button><input id="jml" value="1" readonly><button type="button" id="plus">+</button></div>
-    <label for="bayar">Metode Pembayaran</label>
-    <select id="bayar"><option>COD (Bayar di Tempat)</option><option>Transfer Bank</option></select>
-    <div class="summary">
-      <div><span>Harga normal</span><s id="sNormal">Rp298.000</s></div>
-      <div><span>Diskon 50%</span><span id="sDisc" style="color:var(--green)">-Rp149.000</span></div>
-      <div><span>Ongkir</span><span style="color:var(--green)">GRATIS</span></div>
-      <div class="total"><span>Total</span><span id="sTotal">Rp149.000</span></div>
+    <div class="qty"><button type="button" id="minus" aria-label="Kurangi">−</button><input id="jml" value="1" readonly aria-label="Jumlah"><button type="button" id="plus" aria-label="Tambah">+</button></div>
+    <p class="hint">💡 Banyak yang ambil 2: satu buat sendiri, satu buat kado.</p>
+    <label>Metode Pembayaran</label>
+    <div class="pay" id="payRow">
+      <button type="button" class="on" data-v="COD (Bayar di Tempat)">💵 COD<small>Bayar saat sampai</small></button>
+      <button type="button" data-v="Transfer Bank">🏦 Transfer<small>Bank / e-wallet</small></button>
     </div>
-    <button class="btn wa" type="submit">✅ KIRIM PESANAN VIA WHATSAPP</button>
-    <p class="err" id="err">Mohon lengkapi nama, nomor WhatsApp, dan alamat.</p>
+    <label class="commit"><input type="checkbox" id="komit"><span>Saya <b>serius memesan</b> dan siap menerima paket serta membayar saat kurir datang.</span></label>
+    <div class="sum">
+      <div><span>Harga normal</span><s id="sNormal">Rp298.000</s></div>
+      <div><span>Potongan promo</span><span id="sDisc" style="color:var(--green)">-Rp149.000</span></div>
+      <div><span>Ongkir</span><span style="color:var(--green)">GRATIS</span></div>
+      <div class="tot"><span>Total bayar</span><span id="sTotal">Rp149.000</span></div>
+    </div>
+    <button class="btn wa pulse" type="submit">✅ KIRIM PESANAN SEKARANG<small>Lanjut ke WhatsApp admin</small></button>
+    <p class="err" id="err"></p>
+    <div class="safe"><span>🔒 Data aman</span><span>💵 Bisa COD</span><span>🛡️ Ganti jika rusak</span></div>
   </form>
+</section>
+
+<!-- P.S. -->
+<section class="ps rv">
+  <p><b>P.S.</b> Kalau kamu baca sampai sini, artinya kamu memang suka sama jamnya. Jangan sampai cuma jadi "hampir beli".</p>
+  <p><b>P.P.S.</b> Ingat, kamu <b>nggak bayar apa-apa sekarang</b>. Bayarnya nanti, waktu jam sudah ada di tanganmu.</p>
+  <a href="#order" class="btn">🛒 PESAN SEKARANG – Rp149.000</a>
 </section>
 
 <footer>© 2026 Jam Serut Mewah · Admin siap melayani via WhatsApp</footer>
 </div>
 
-<!-- STICKY BAR -->
-<div class="sticky"><div class="sticky-in">
-  <div class="p"><s>Rp298.000</s><b>Rp149.000</b></div>
+<!-- STICKY -->
+<div class="sticky" id="sticky"><div class="si">
+  <div class="p"><s id="coret2">Rp298.000</s><b>Rp149.000</b><small id="stickyStock">🔥 Stok promo terbatas</small></div>
   <a href="#order" class="btn">Pesan Sekarang</a>
 </div></div>
 
-<!-- POPUP -->
-<div class="toast" id="toast"><button class="x" id="tx" aria-label="Tutup">×</button><img src="1.jpeg" alt=""><div class="t" id="tt"></div></div>
+<div class="toast" id="toast"><button class="xx" id="tx" aria-label="Tutup">×</button><img src="img/1-160.jpg" width="44" height="44" alt=""><div class="t" id="tt"></div></div>
 
 <script>
 /* ================== PENGATURAN — EDIT DI SINI ================== */
 const CONFIG = {
   nomorWA: "62882017485438",  // nomor WA admin (format 62...)
+  pixelId: "",                // Meta Pixel ID. Kosong = pixel tidak aktif
   harga: 149000,
-  hargaNormal: 298000,
+  hargaNormal: 298000,        // harga coret
+  stokTotal: 0,               // jumlah stok promo AWAL (misal 100). 0 = bar stok disembunyikan
+  stokSisa: 0,                // sisa stok promo SEKARANG (update manual sesuai stok asli)
+  terjual: 0,                 // total terjual ASLI (misal 1250). 0 = tidak ditampilkan
+  rating: "",                 // rating asli, misal "4.9". Kosong = tidak ditampilkan
+  proteksi: true,             // true = matikan klik kanan, copy, drag gambar & shortcut inspect
 };
 
-/* TESTIMONI: isi dengan ulasan ASLI dari pembeli (minta izin dulu).
-   Kalau masih kosong, bagian testimoni otomatis disembunyikan.
-   foto boleh dikosongkan, atau isi nama file screenshot chat/foto pembeli. */
-const TESTIMONI = [
-  // { nama: "Rina", kota: "Bekasi", bintang: 5, teks: "Tulis ulasan asli di sini", foto: "testi-rina.jpg" },
+const WARNA = [
+  { nama: "Rose Pink",   bg: "linear-gradient(135deg,#f3c6c9,#d39a8d)", foto: "img/1-720.jpg" },
+  { nama: "Silver",      bg: "linear-gradient(135deg,#f4f4f4,#b5b5b5)", foto: "img/2-720.jpg" },
+  { nama: "Hijau Tosca", bg: "linear-gradient(135deg,#1fae8f,#d39a8d)", foto: "img/3-720.jpg" },
+  { nama: "Hitam Gold",  bg: "linear-gradient(135deg,#3a3a3a,#c9a45c)", foto: "img/3-720.jpg" },
+  { nama: "Merah Ruby",  bg: "linear-gradient(135deg,#c0202c,#d39a8d)", foto: "img/3-720.jpg" },
 ];
 
-/* POPUP PEMBELI: isi dengan pembeli ASLI (cukup nama depan + kota).
-   "ulasan" opsional — kalau diisi, popup menampilkan komentar singkat pembeli itu.
-   Kalau kosong, popup menampilkan info promo saja. */
+/* TESTIMONI: isi dengan ulasan ASLI pembeli (minta izin). Kosong = bagian disembunyikan.
+   foto: nama file screenshot chat / foto pembeli (taruh di folder img/). */
+const TESTIMONI = [
+  // { nama: "Rina", kota: "Bekasi", bintang: 5, teks: "Ulasan asli di sini", foto: "img/testi-rina.jpg" },
+];
+
+/* POPUP PEMBELI: isi dengan pesanan ASLI (nama depan + kota). Kosong = popup info promo. */
 const ORDER_ASLI = [
-  // { nama: "Dewi", kota: "Surabaya", warna: "Rose Pink", waktu: "2 hari lalu", ulasan: "Komentar asli dari pembeli" },
+  // { nama: "Dewi", kota: "Surabaya", warna: "Rose Pink", waktu: "2 jam lalu" },
 ];
 /* =============================================================== */
 
+const $ = id => document.getElementById(id);
 const rp = n => "Rp" + n.toLocaleString("id-ID");
+$("coret1").textContent = $("coret2").textContent = rp(CONFIG.hargaNormal);
 
-/* countdown: reset tiap tengah malam */
+/* ===== PROTEKSI (penghalang ringan, bukan pengaman mutlak) ===== */
+if (CONFIG.proteksi){
+  const block = e => { e.preventDefault(); return false; };
+  document.addEventListener("contextmenu", block);
+  document.addEventListener("dragstart", block);
+  document.addEventListener("copy", e => { if (!/INPUT|TEXTAREA/.test(document.activeElement.tagName)) block(e); });
+  document.addEventListener("keydown", e => {
+    const k = (e.key || "").toLowerCase(), c = e.ctrlKey || e.metaKey;
+    if (k === "f12" || (c && ["u","s","p"].includes(k)) || (c && e.shiftKey && ["i","j","c"].includes(k)) || (e.metaKey && e.altKey && ["i","j","c","u"].includes(k))) block(e);
+  });
+}
+
+/* ===== META PIXEL ===== */
+if (CONFIG.pixelId){
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+  n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+  document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', CONFIG.pixelId); fbq('track', 'PageView');
+}
+const PRODUK = { content_name: "Jam Serut Mewah", content_type: "product", content_ids: ["jam-serut-mewah"], currency: "IDR" };
+const px = (ev, d) => { try { if (window.fbq) fbq('track', ev, Object.assign({}, PRODUK, d)); } catch(e){} };
+px('ViewContent', { value: CONFIG.harga });
+let icSent = false;
+const fireIC = () => { if (!icSent){ icSent = true; px('InitiateCheckout', { value: CONFIG.harga, num_items: 1 }); } };
+
+/* ===== scroll halus ke form (aman di iOS) ===== */
+document.querySelectorAll('a[href="#order"]').forEach(a => a.addEventListener("click", e => {
+  e.preventDefault(); fireIC();
+  $("order").scrollIntoView({ behavior: "smooth", block: "start" });
+}));
+
+/* ===== stok & bukti sosial (hanya tampil kalau diisi angka asli) ===== */
+if (CONFIG.stokTotal > 0){
+  const pct = Math.max(4, Math.min(100, Math.round((1 - CONFIG.stokSisa / CONFIG.stokTotal) * 100)));
+  $("stockTxt").textContent = "Sisa " + CONFIG.stokSisa + " pcs";
+  $("stickyStock").textContent = "🔥 Sisa " + CONFIG.stokSisa + " pcs harga promo";
+  requestAnimationFrame(() => setTimeout(() => $("stockBar").style.width = pct + "%", 300));
+} else $("stockBox").style.display = "none";
+const proofItems = [];
+if (CONFIG.terjual > 0) proofItems.push(`<div><b>${CONFIG.terjual.toLocaleString("id-ID")}+</b>sudah terjual</div>`);
+if (CONFIG.rating) proofItems.push(`<div><b>⭐ ${CONFIG.rating}</b>rating pembeli</div>`);
+if (proofItems.length){ $("proof").innerHTML = proofItems.join(""); $("proof").style.display = "flex"; }
+
+/* ===== countdown sampai tengah malam ===== */
+const pad = x => String(x).padStart(2, "0");
 function tick(){
   const now = new Date(), end = new Date(now); end.setHours(23,59,59,999);
-  let d = Math.max(0, Math.floor((end - now)/1000));
-  const pad = x => String(x).padStart(2,"0");
-  document.getElementById("h").textContent = pad(Math.floor(d/3600));
-  document.getElementById("m").textContent = pad(Math.floor(d%3600/60));
-  document.getElementById("s").textContent = pad(d%60);
+  const d = Math.max(0, Math.floor((end - now) / 1000));
+  $("h").textContent = pad(Math.floor(d / 3600)); $("m").textContent = pad(Math.floor(d % 3600 / 60)); $("s").textContent = pad(d % 60);
 }
-tick(); setInterval(tick,1000);
+tick(); setInterval(tick, 1000);
 
-/* gallery */
-document.querySelectorAll(".thumbs img").forEach(t => t.onclick = () => {
-  document.getElementById("mainImg").src = t.src;
-  document.querySelectorAll(".thumbs img").forEach(x => x.classList.remove("on"));
-  t.classList.add("on");
+/* ===== galeri ===== */
+const mainImg = $("mainImg");
+function showImg(src){
+  mainImg.style.opacity = 0;
+  setTimeout(() => { mainImg.src = src; mainImg.style.opacity = 1; }, 140);
+  document.querySelectorAll(".thumbs img").forEach(x => x.classList.toggle("on", x.dataset.big === src));
+}
+document.querySelectorAll(".thumbs img").forEach(t => t.addEventListener("click", () => showImg(t.dataset.big)));
+
+/* ===== warna (sinkron atas & form) ===== */
+let warna = WARNA[0].nama;
+WARNA.forEach(w => {
+  const html = `<div class="dot" style="background:${w.bg}"></div>${w.nama}`;
+  const a = document.createElement("button"); a.type = "button"; a.className = "col"; a.dataset.v = w.nama; a.innerHTML = html;
+  a.onclick = () => { setWarna(w.nama); showImg(w.foto); };
+  $("colorRow").appendChild(a);
+  const b = document.createElement("button"); b.type = "button"; b.dataset.v = w.nama; b.innerHTML = html;
+  b.onclick = () => setWarna(w.nama);
+  $("pickRow").appendChild(b);
+});
+function setWarna(n){ warna = n; document.querySelectorAll("#colorRow button,#pickRow button").forEach(x => x.classList.toggle("on", x.dataset.v === n)); }
+setWarna(warna);
+
+let bayar = "COD (Bayar di Tempat)";
+document.querySelectorAll("#payRow button").forEach(b => b.onclick = () => {
+  bayar = b.dataset.v; document.querySelectorAll("#payRow button").forEach(x => x.classList.toggle("on", x === b));
 });
 
-/* testimoni */
+/* ===== testimoni ===== */
 if (TESTIMONI.length){
-  const g = document.getElementById("testiGrid");
   TESTIMONI.forEach(t => {
-    const el = document.createElement("div"); el.className = "testi";
-    el.innerHTML = `<div class="testi-head"><div class="avatar"></div><div><b></b><small></small></div></div><div class="stars"></div><p></p>`;
-    el.querySelector(".avatar").textContent = t.nama[0].toUpperCase();
-    el.querySelector("b").textContent = t.nama;
-    el.querySelector("small").textContent = (t.kota || "") + " · Pembeli terverifikasi";
+    const el = document.createElement("div"); el.className = "tc";
+    el.innerHTML = `<div class="th"><div class="av"></div><div><b></b><small></small></div></div><div class="stars"></div><p></p>`;
+    el.querySelector(".av").textContent = t.nama[0].toUpperCase();
+    el.querySelector("b").textContent = t.nama + (t.kota ? " · " + t.kota : "");
+    el.querySelector("small").textContent = "✓ Pembeli terverifikasi";
     el.querySelector(".stars").textContent = "★".repeat(t.bintang || 5);
-    el.querySelector("p").textContent = t.teks;
-    if (t.foto){ const i = document.createElement("img"); i.src = t.foto; i.alt = "Foto dari " + t.nama; i.loading = "lazy"; el.appendChild(i); }
-    g.appendChild(el);
+    el.querySelector("p").textContent = "“" + t.teks + "”";
+    if (t.foto){ const i = new Image(); i.src = t.foto; i.alt = "Foto dari " + t.nama; i.loading = "lazy"; el.appendChild(i); }
+    $("testiGrid").appendChild(el);
   });
-  document.getElementById("testiSection").style.display = "";
+  $("testiSection").style.display = "block";
 }
 
-/* popup */
+/* ===== popup ===== */
 const PROMO = [
   "<b>🚚 Gratis ongkir</b> ke seluruh Indonesia<small>Berlaku untuk semua warna</small>",
-  "<b>💵 Bisa COD</b> — bayar saat barang sampai<small>Aman tanpa transfer dulu</small>",
-  "<b>🔥 Diskon 50%</b> cuma Rp149.000<small>Promo berakhir hari ini</small>",
-  "<b>🛡️ Garansi tukar</b> jika barang rusak<small>Cukup kirim video unboxing</small>",
+  "<b>💵 Bisa COD</b> — bayar saat barang sampai<small>Nggak perlu transfer dulu</small>",
+  "<b>⌚ Cuma ± Rp408/hari</b> dipakai setahun<small>Lebih hemat dari secangkir kopi</small>",
+  "<b>🛡️ Rusak? Ganti baru</b><small>Cukup kirim video unboxing</small>",
 ];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c]));
 const msgs = ORDER_ASLI.length
-  ? ORDER_ASLI.map(o => o.ulasan
-      ? `<b>${o.nama}</b> · ${o.kota} <span style="color:#f5a623">★★★★★</span><br>“${o.ulasan}”<small>Beli ${o.warna} · ${o.waktu}</small>`
-      : `<b>${o.nama}</b> dari ${o.kota} baru memesan<br>Jam Serut – ${o.warna}<small>${o.waktu}</small>`)
+  ? ORDER_ASLI.map(o => `<b>${esc(o.nama)}</b> dari ${esc(o.kota)} baru memesan<br>Jam Serut – ${esc(o.warna)}<small>${esc(o.waktu)}</small>`)
   : PROMO;
-let idx = 0, closed = false;
-const toast = document.getElementById("toast"), tt = document.getElementById("tt");
-document.getElementById("tx").onclick = () => { closed = true; toast.classList.remove("show"); };
+let ti = 0, closed = false;
+const toast = $("toast");
+$("tx").onclick = () => { closed = true; toast.classList.remove("show"); };
 function showToast(){
-  if (closed) return;
-  tt.innerHTML = msgs[idx++ % msgs.length];
-  toast.classList.add("show");
-  setTimeout(() => toast.classList.remove("show"), 5000);
+  if (closed || document.hidden) return;
+  $("tt").innerHTML = msgs[ti++ % msgs.length];
+  toast.classList.add("show"); setTimeout(() => toast.classList.remove("show"), 5000);
 }
-setTimeout(() => { showToast(); setInterval(showToast, 12000); }, 4000);
+setTimeout(() => { showToast(); setInterval(showToast, 14000); }, 6000);
 
-/* order form */
-const jml = document.getElementById("jml");
-function upd(){
+/* ===== observer: animasi, sticky bar, InitiateCheckout ===== */
+const els = document.querySelectorAll(".rv");
+if ("IntersectionObserver" in window){
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .08, rootMargin: "0px 0px -40px 0px" });
+  els.forEach(el => io.observe(el));
+  let heroOut = false, orderIn = false;
+  const upd = () => $("sticky").classList.toggle("show", heroOut && !orderIn);
+  new IntersectionObserver(e => { heroOut = !e[0].isIntersecting; upd(); }).observe(document.querySelector(".cta"));
+  new IntersectionObserver(e => { orderIn = e[0].isIntersecting; if (orderIn) fireIC(); upd(); }, { threshold: .15 }).observe($("orderForm"));
+} else { els.forEach(el => el.classList.add("in")); $("sticky").classList.add("show"); }
+
+/* ===== form order ===== */
+const jml = $("jml");
+function hitung(){
   const q = +jml.value;
-  document.getElementById("sNormal").textContent = rp(CONFIG.hargaNormal*q);
-  document.getElementById("sDisc").textContent = "-" + rp((CONFIG.hargaNormal-CONFIG.harga)*q);
-  document.getElementById("sTotal").textContent = rp(CONFIG.harga*q);
+  $("sNormal").textContent = rp(CONFIG.hargaNormal * q);
+  $("sDisc").textContent = "-" + rp((CONFIG.hargaNormal - CONFIG.harga) * q);
+  $("sTotal").textContent = rp(CONFIG.harga * q);
 }
-document.getElementById("plus").onclick = () => { jml.value = Math.min(10, +jml.value+1); upd(); };
-document.getElementById("minus").onclick = () => { jml.value = Math.max(1, +jml.value-1); upd(); };
-document.getElementById("orderForm").onsubmit = e => {
+$("plus").onclick = () => { jml.value = Math.min(10, +jml.value + 1); hitung(); };
+$("minus").onclick = () => { jml.value = Math.max(1, +jml.value - 1); hitung(); };
+hitung();
+$("hp").addEventListener("input", e => { e.target.value = e.target.value.replace(/[^\d+]/g, ""); });
+$("orderForm").onsubmit = e => {
   e.preventDefault();
-  const v = id => document.getElementById(id).value.trim();
-  if (!v("nama") || !v("hp") || !v("alamat")){ document.getElementById("err").style.display = "block"; return; }
-  document.getElementById("err").style.display = "none";
+  const v = id => $(id).value.trim(), err = $("err");
+  const hp = v("hp").replace(/\D/g, "");
+  let msg = "";
+  if (!v("nama") || !hp || !v("alamat")) msg = "Mohon lengkapi nama, nomor WhatsApp, dan alamat ya kak 🙏";
+  else if (hp.length < 10 || hp.length > 14) msg = "Nomor WhatsApp sepertinya belum benar (10–14 angka).";
+  else if (v("alamat").length < 15) msg = "Alamat terlalu singkat — tulis lengkap sampai kecamatan & kota ya.";
+  else if (!$("komit").checked) msg = "Centang dulu pernyataan serius memesan ya kak 🙏";
+  if (msg){ err.textContent = msg; err.style.display = "block"; return; }
+  err.style.display = "none";
   const q = +jml.value;
   const text =
 `Halo kak, saya mau pesan *Jam Serut Mewah* 🙏
@@ -417,11 +683,14 @@ document.getElementById("orderForm").onsubmit = e => {
 Nama: ${v("nama")}
 No. WA: ${v("hp")}
 Alamat: ${v("alamat")}
-Warna: ${v("warna")}
+Warna: ${warna}
 Jumlah: ${q}
-Pembayaran: ${v("bayar")}
-Total: ${rp(CONFIG.harga*q)} (gratis ongkir)`;
-  window.open("https://wa.me/" + CONFIG.nomorWA + "?text=" + encodeURIComponent(text), "_blank");
+Pembayaran: ${bayar}
+Total: ${rp(CONFIG.harga * q)} (gratis ongkir)
+
+Saya siap menerima paket & membayar saat kurir datang.`;
+  px('Purchase', { value: CONFIG.harga * q, num_items: q, content_category: warna });
+  location.href = "https://wa.me/" + CONFIG.nomorWA + "?text=" + encodeURIComponent(text);
 };
 </script>
 </body>
